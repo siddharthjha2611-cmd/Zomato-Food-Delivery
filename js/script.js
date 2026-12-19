@@ -53,21 +53,10 @@ search.addEventListener("input", function () {
         });
 });
 
-search.addEventListener("keydown", function (event) {
-    if (event.key === "Enter") {
-        suggestions.replaceChildren();
 
-        if (search.value.trim() === "") {
-            alert("Please enter a dish or cuisine!");
-        } else {
-            alert("Searching for: " + search.value);
-        }
+document.addEventListener("click", function (event) {
+    if (event.target !== search &&
+        !suggestions.contains(event.target)) {
+        suggestions.replaceChildren();
     }
 });
-
-// document.addEventListener("click", function (event) {
-//     if (event.target !== search &&
-//         !suggestions.contains(event.target)) {
-//         suggestions.replaceChildren();
-//     }
-// });
