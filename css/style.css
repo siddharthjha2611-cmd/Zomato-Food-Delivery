@@ -1,0 +1,221 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: #fff5f5;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 6%;
+    background: linear-gradient(120deg, #b91c2b, #e23744);
+    box-shadow: 0 4px 20px #0002;
+    position: relative;
+    z-index: 2;
+}
+
+.delivery-section {
+    padding: 50px 8%;
+    background: #fff8f8;
+    text-align: center;
+}
+
+.delivery-section h2 {
+    font-size: 38px;
+    color: #e23744;
+    margin-bottom: 10px;
+}
+
+.delivery-section p {
+    color: #555;
+    font-size: 17px;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.food-card {
+    width: 240px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(226, 55, 68, 0.15);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    padding-bottom: 20px;
+}
+
+.food-card:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+.food-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    font-size: 24px;
+    color: #e23744;
+    margin: 15px 0 5px;
+}
+
+.food-card p {
+    font-size: 15px;
+}
+
+header > img {
+    width: px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+    mix-blend-mode: darken;
+}
+
+header ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    list-style: none;
+}
+
+header a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 24px;
+    color: white;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+header a:hover {
+    background: #ffffff30;
+}
+
+header li:last-child a {
+    background: white;
+    color: #b91c2b;
+    font-weight: bold;
+}
+
+/* Hero section */
+main {
+    flex: 1;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Sirf doosri image background banegi */
+main > img:nth-of-type(2) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(#42071099, #160508bb);
+    z-index: -1;
+}
+
+/* Main section ka logo */
+
+
+main > img:first-of-type {
+    width: 500px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+main p {
+    max-width: 800px;
+    margin-bottom: 28px;
+    color: white;
+    font-size: clamp(28px, 5vw, 60px);
+    font-weight: bold;
+    line-height: 1.15;
+    text-shadow: 0 3px 12px #0006;
+}
+
+#text {
+    width: 100%;
+    max-width: 580px;
+    padding: 18px 24px;
+    border: 2px solid transparent;
+    border-radius: 40px;
+    background: white;
+    color: #222;
+    font: inherit;
+    box-shadow: 0 8px 25px #0003;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+#text:focus {
+    outline: none;
+    border-color: #e23744;
+    box-shadow: 0 0 20px #e2374480;
+}
+
+
+
+/* Footer */
+footer {
+    padding: 20px;
+    background: #211719;
+    color: #eee;
+    text-align: center;
+    border-top: 4px solid #e23744;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header ul {
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    header a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+}

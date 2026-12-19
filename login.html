@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #cb202d, #ff4b5c, #ff8a80);
+}
+
+body > div {
+    width: 400px;
+    max-width: 90%;
+    padding: 45px 35px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #e23744;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+a {
+    display: block;
+    padding: 15px;
+    margin: 15px 0;
+    background: linear-gradient(135deg, #e23744, #ff4b5c);
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(226, 55, 68, 0.3);
+}
+
+a:hover {
+    transform: translateY(-5px) scale(1.03);
+    background: linear-gradient(135deg, #cb202d, #e23744);
+    box-shadow: 0 10px 20px rgba(226, 55, 68, 0.5);
+}
+
+a:active {
+    transform: scale(0.97);
+}
+    </style>
+<body>
+    <div>
+        <h1>Login With :</h1>
+        <a href = "gmail.html"> Gmail</a>
+        <a href = "phone.html"> Phone</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Over - Developer Edition</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: repeating-linear-gradient(
+        45deg,
+        #181818,
+        #181818 20px,
+        #222 20px,
+        #222 40px
+    );
+    font-family: 'Comic Sans MS', cursive;
+}
+
+p {
+    position: relative;
+    background: #ffcc00;
+    color: #222;
+    padding: 60px 40px;
+    border: 5px dashed #222;
+    border-radius: 20px;
+    font-size: clamp(25px, 5vw, 55px);
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 10px 10px 0 #e23744;
+    transform: rotate(-3deg);
+    animation: shake 1.5s infinite;
+    max-width: 85%;
+}
+
+p::before {
+    content: "GAME OVER 💀";
+    display: block;
+    color: #e23744;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+}
+
+p::after {
+    content: "Developer needs more tutorials! 🤡";
+    display: block;
+    font-size: 0.45em;
+    margin-top: 20px;
+    color: #555;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: rotate(-3deg);
+    }
+
+    25% {
+        transform: rotate(2deg);
+    }
+
+    50% {
+        transform: rotate(-2deg);
+    }
+
+    75% {
+        transform: rotate(3deg);
+    }
+}
+    </style>
+</head>
+<body>
+    <p>Bas Bhai Itna Hi Ata Hai Mujhe. Goo Khao!</p>
+</body>
+</html>
